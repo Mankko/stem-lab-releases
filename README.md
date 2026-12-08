@@ -2,12 +2,12 @@
 
 **Free Windows music practice and audio separation tool · 무료 Windows 음악 연습 도구**
 
-Current stable version: **v0.9.1**  
+Current stable version: **v0.9.2**  
 Windows 10/11 x64 · MDI Soft
 
 [Download Windows installer](https://github.com/Mankko/stem-lab-releases/releases/latest/download/StemLab-Setup-x64.exe) · [Latest release](https://github.com/Mankko/stem-lab-releases/releases/latest)
 
-SHA256: `A1C0C942080EA13C42259A372096F066FA5DF46D0D6406DB43774C0CAE2E9D39`
+SHA256: `79C0BC4582AE8E73474A23519FBD62EA977460786BA146940501A84276837A77`
 
 ## Features
 
